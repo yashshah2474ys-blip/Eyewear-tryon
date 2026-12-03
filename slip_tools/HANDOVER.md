@@ -54,3 +54,6 @@
 - ON HOLD (only when owner says staff gave): add to Mahasin slip -> Marco Poly PG BRC Blue Prog +0.75 A+1.75 1; Marco Cyl PG BRC KT -0.50 x90 A+1.25 1/2;
   Marco Cyl PG BRC KT +0.25 x180 A+2.25 2 (owner asked staff to give).
   NEXT after batch8 verify: STOCK DIFFERENCE (OUT): Marco PG BRC KT HMC (-) -2.00 A+1.50 1, -2.00 A+2.75 1/2 (not physically there).
+- VERIFIED 14:54: 632 MAHASIN STOCK 46/36.5 (batch9; big loads take a few minutes - don't call it failed early). batch9 trashed.
+- batch10 stock difference uploaded: STOCK DIFFERENCE, Marco PG BRC KT HMC (-) -2.00 A+1.50 1 (D22), A+2.75 0.5 (I22).
+  Still ON HOLD: Mahasin 3 add-on lines (owner will say when staff gave).
