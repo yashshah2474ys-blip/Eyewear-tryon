@@ -45,3 +45,4 @@
   Then part2 = gold 56 lines/151 with slip = Anas slip no. Then Tapan Saha 2 parts (scratchpad tapan_p1/p2.csv).
 - VERIFIED 13:56: 630 A.ONE OPTICAL /ANAS part1 (blue 53/150). batch5 anas part2 (gold 56/151, slip 630) uploaded. Then Tapan p1 (new) + p2. Tapan PG BRC -5.00 = 1.5 (owner).
 - VERIFIED 14:02: 630 Anas part2 (gold 56/151) -> Anas total 301. batch6 tapan part1 (60 lines/98.5, new slip) uploaded; part2 67 lines/117.5 -> slip = Tapan no.
+- VERIFIED 14:08: 631 TAPAN SAHA part1 60/98.5. batch7 tapan part2 (67/117.5, slip 631) uploaded.
