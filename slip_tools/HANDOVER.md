@@ -32,3 +32,6 @@
 - 03-12 batch1 uploaded (Drive 13j52HZhEZqQIfMgImg6_S9xIBstpc-uB, 65 lines): ANIL CHENNAI 195 / Kohinoor 119 / VARDHAMAN BHUSAWAL 100.
   Expect slips ~625-627. Verify in _HISTORY, then trash the file.
 - Owner: lines crossed by party/boss are NOT given (not staff-missed). Ask doubts one by one.
+- VERIFIED 03-12 13:20: 625 ANIL CHENNAI 31/195, 626 KOHINOOR 22/119, 627 VARDHAMAN BHUSAWAL 12/100. batch1 trashed.
+  On hold: Anil compound prog HC (Marco Comp Prog HC (+) x180 +1.50/+1.75 +0.50 A+2.50) - owner to ask boss.
+  Next batch: 03-12 batch2.
