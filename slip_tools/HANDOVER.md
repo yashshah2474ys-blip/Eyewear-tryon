@@ -39,3 +39,4 @@
   Ready in scratchpad, not uploaded: Anas blue (53 lines, 150) then Anas gold (56 lines, 151, slip = Anas no).
   Tapan Saha: open doubts (cyl BRC KT read 80 vs staff 76.5; PG BRC minus read 17 vs staff 20.5).
 - Reading: "A+2.00 TO 1/2 A+3.00" = every add in range, qty each; staff dot/tick each add written in blue. "e"/circled e = C = Connect.
+- 03-12 batch3 uploaded (1spWg0KY9bGnWcG_xOGWSvT2MQ7Ug8Rxy): VARDHAMAN CANNING STREET 36 lines/395, M.M CANING ST 19 lines/12.5. Next: Anas blue, then Anas gold.
