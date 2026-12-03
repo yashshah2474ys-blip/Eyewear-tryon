@@ -108,3 +108,8 @@ PARTIES
 - In replies always name the ITEM (lens name) for every party, e.g. Anas = Marco LR BRC Blue Prog HMC (+) / Marco LR BRC Prog HMC Gold.
 - Do NOT check _HISTORY for old/duplicate slips unless the owner asks. A paper sent = a new slip.
 - Plus sph / minus cyl that has no cell (e.g. 55 dia +11.00 -1.50): TRANSPOSE ("break the power") -> +9.50 +1.50. Don't ask.
+- Party name not clearly a saved name -> ASK the owner before the batch. Never invent a new party from a misread name.
+  "Harval" was HARUN (slip 638 wrongly posted as HARVAL). "Kanmaya/Kanneija" = KANAIYA AHMEDABAD.
+- Rijaaz/Riyaaz = RIYAAZ (today's same-day slip). Sub-names (Pintu) go under him.
+- Circled letter beside a line (D, A, N, M...) = envelope mark written by staff. "Blue KT" written under a B/C KT box = MARCO BRC BLUE KT HMC.
+- Batches of ~70 lines can exceed execution time -> keep each batch <= ~50 lines.
