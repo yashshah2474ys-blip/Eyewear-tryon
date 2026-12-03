@@ -116,3 +116,4 @@ PARTIES
 - B/C KT = CONNECT BRC KT HMC. "Blue" must be written ON THE LINE for a Blue tab; never infer Blue from a word elsewhere.
 - Jit/Jeet = JEET. Sudershan (Malda) = SUDARSHAN.
 - NEVER guess an item from a rule when the paper says otherwise. If the paper doesn't say it, ask.
+- BEFORE UPLOAD, show per party a table: full ITEM name per line + tag "written on paper" or "my rule/guess". Any "my rule/guess" item = ASK the owner first, never pick it. Owner checks item names against the paper + packing totals (owner asked 03-12: he only caught errors by reading item names).
