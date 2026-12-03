@@ -40,3 +40,6 @@
   Tapan Saha: open doubts (cyl BRC KT read 80 vs staff 76.5; PG BRC minus read 17 vs staff 20.5).
 - Reading: "A+2.00 TO 1/2 A+3.00" = every add in range, qty each; staff dot/tick each add written in blue. "e"/circled e = C = Connect.
 - 03-12 batch3 uploaded (1spWg0KY9bGnWcG_xOGWSvT2MQ7Ug8Rxy): VARDHAMAN CANNING STREET 36 lines/395, M.M CANING ST 19 lines/12.5. Next: Anas blue, then Anas gold.
+- VERIFIED 13:44: 628 VARDHAMAN CANNING STREET 36/395, 629 M.M CANING ST 19/12.5. batch3 trashed.
+- batch4 anas part1 uploaded (1E0G17oGu_X9JMxFn5D3fuK2fiAN7Yr8s): A.ONE OPTICAL /ANAS, Marco LR BRC Blue Prog (+) 53 lines/150.
+  Then part2 = gold 56 lines/151 with slip = Anas slip no. Then Tapan Saha 2 parts (scratchpad tapan_p1/p2.csv).
