@@ -29,3 +29,6 @@
 - Today's slips so far (03-12): SUNNY 601, RIYAAZ 604, MOIDUL 613 + 624, MUNNA 615 (YUSUF / ASGAR none yet).
 - No CLAUDE SLIP batch CSV pending in Drive (last Claude batch file = "28-11 uppar part09", trashed).
 - Next slip no. will be 625.
+- 03-12 batch1 uploaded (Drive 13j52HZhEZqQIfMgImg6_S9xIBstpc-uB, 65 lines): ANIL CHENNAI 195 / Kohinoor 119 / VARDHAMAN BHUSAWAL 100.
+  Expect slips ~625-627. Verify in _HISTORY, then trash the file.
+- Owner: lines crossed by party/boss are NOT given (not staff-missed). Ask doubts one by one.
