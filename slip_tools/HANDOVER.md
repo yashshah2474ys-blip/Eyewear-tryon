@@ -64,3 +64,5 @@
 - Kohinoor -3.25/-3.75/-4.25 x = NOT supposed to be given (owner). Staff missed: none.
 - Owner: envelope letter D on slip is staff's envelope mark. Sunny last line +1.50 A+2.50 = KT HC (Connect), 2 prs.
 - Still ON HOLD: Mahasin 3 add-ons, Anil 625 comp prog HC.
+- batch11 hit max execution time. VERIFIED posted: 634 GUPTA SILIGURI 1, 635 KANAIYA AHMEDABAD 15, 636 KOHINOOR 119, 637 VINOD BHAI 6, 638 HARVAL 10, 639 YUSUF 59.5, 604 RIYAAZ +28. Sunny + Solo NOT posted (cells untouched). batch11 trashed.
+- batch12 uploaded (id 1iN3r2ksoJECkDlvnm6IniNzwY-4gelWu): SUNNY 9 -> 601, SOLO 49 new. 20 lines. Lesson: ~70 lines can time out; keep batches <= ~50 lines.
