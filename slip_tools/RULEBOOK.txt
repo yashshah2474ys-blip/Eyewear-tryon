@@ -81,7 +81,7 @@ PARTIES
 
 [26-11 Raj Optical additions]
 - RED marks on a page = not entered in this slip (owner tells whose). Staff page total = blue + red given.
-- Plain "BC" (no letter) = normal blue cut -> C.14 BRC SV HMC (cross block for +sph -cyl). Don't ask about C.14 unless C14 / Super / Chalu is written.
+- [CANCELLED 03-12 by owner] Plain "BC"/"BRC" with no letter is NOT C.14. Plain BRC SV = CONNECT BRC SV HMC. C.14 ONLY when C14 / C-14 / Super is written.
 - "Poly" written = Poly tab. "Poly BC" = C.14 POLY BRC GREEN HMC. "BBC" = blue block blue = blue cut BLUE (not plain blue cut).
 - "PG BDC/BBC" with Blue = MARCO PG BRC BLUE HMC.
 - CR KT = normal KT HC tabs (Eco/London/Connect); CR HC = BIRD SV HC. Air Bulu with CB = C.14 BRC CRYSTAL BLUE HMC.
@@ -113,3 +113,6 @@ PARTIES
 - Rijaaz/Riyaaz = RIYAAZ (today's same-day slip). Sub-names (Pintu) go under him.
 - Circled letter beside a line (D, A, N, M...) = envelope mark written by staff. "Blue KT" written under a B/C KT box = MARCO BRC BLUE KT HMC.
 - Batches of ~70 lines can exceed execution time -> keep each batch <= ~50 lines.
+- B/C KT = CONNECT BRC KT HMC. "Blue" must be written ON THE LINE for a Blue tab; never infer Blue from a word elsewhere.
+- Jit/Jeet = JEET. Sudershan (Malda) = SUDARSHAN.
+- NEVER guess an item from a rule when the paper says otherwise. If the paper doesn't say it, ask.
