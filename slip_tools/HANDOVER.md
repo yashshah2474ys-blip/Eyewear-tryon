@@ -58,3 +58,9 @@
 - batch10 stock difference uploaded: STOCK DIFFERENCE, Marco PG BRC KT HMC (-) -2.00 A+1.50 1 (D22), A+2.75 0.5 (I22).
   Still ON HOLD: Mahasin 3 add-on lines (owner will say when staff gave).
 - VERIFIED 15:01: 633 STOCK DIFFERENCE (2 lines, 1.5 prs). batch10 trashed. Nothing pending in Drive. Next batch: 03-12 batch11.
+
+## 03-12 batch11 UPLOADED 15:34 (Drive id 15j-qvFbRpxc19yAszdLln6DX5GvrJA-r) - 72 lines, 296.5 prs
+- GUPTA SILIGURI 1, KANAIYA AHMEDABAD 15 (paper said "Kanmaya" = Kanaiya), KOHINOOR 119, VINOD BHAI 6, HARVAL 10, SOLO 49, YUSUF 59.5 (new), RIYAAZ 28 -> slip 604, SUNNY 9 -> slip 601.
+- Staff missed: Kohinoor Connect BRC Blue SV -3.25/-3.75/-4.25 (3P x each, stock exists).
+- Owner: envelope letter D on slip is staff's envelope mark. Sunny last line +1.50 A+2.50 = KT HC (Connect), 2 prs.
+- Still ON HOLD: Mahasin 3 add-ons, Anil 625 comp prog HC.
