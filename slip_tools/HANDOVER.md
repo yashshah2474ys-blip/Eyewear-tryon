@@ -43,3 +43,4 @@
 - VERIFIED 13:44: 628 VARDHAMAN CANNING STREET 36/395, 629 M.M CANING ST 19/12.5. batch3 trashed.
 - batch4 anas part1 uploaded (1E0G17oGu_X9JMxFn5D3fuK2fiAN7Yr8s): A.ONE OPTICAL /ANAS, Marco LR BRC Blue Prog (+) 53 lines/150.
   Then part2 = gold 56 lines/151 with slip = Anas slip no. Then Tapan Saha 2 parts (scratchpad tapan_p1/p2.csv).
+- VERIFIED 13:56: 630 A.ONE OPTICAL /ANAS part1 (blue 53/150). batch5 anas part2 (gold 56/151, slip 630) uploaded. Then Tapan p1 (new) + p2. Tapan PG BRC -5.00 = 1.5 (owner).
