@@ -66,3 +66,7 @@
 - Still ON HOLD: Mahasin 3 add-ons, Anil 625 comp prog HC.
 - batch11 hit max execution time. VERIFIED posted: 634 GUPTA SILIGURI 1, 635 KANAIYA AHMEDABAD 15, 636 KOHINOOR 119, 637 VINOD BHAI 6, 638 HARVAL 10, 639 YUSUF 59.5, 604 RIYAAZ +28. Sunny + Solo NOT posted (cells untouched). batch11 trashed.
 - batch12 uploaded (id 1iN3r2ksoJECkDlvnm6IniNzwY-4gelWu): SUNNY 9 -> 601, SOLO 49 new. 20 lines. Lesson: ~70 lines can time out; keep batches <= ~50 lines.
+- VERIFIED batch12: SUNNY +9 on 601, 640 SOLO 49, STOCK DIFFERENCE IN 1 (Solo +1.25 A+2.25). batch12 trashed.
+- 638 posted as HARVAL but is HARUN -> owner to rename in sheet.
+- batch13 uploaded (id 1C2ZyJvStFL59pAOF-ckPnsvEi_0mgUI0): 32 lines 123 prs. JEET 9, SUNNY +11 (601), RIYAAZ +5 (604), GUPTA SILIGURI 8, SUDARSHAN 58, KANAIYA AHMEDABAD 32.
+- Owner suspects earlier mistakes. Slips 600-624 C.14 BRC SV lines may have used the cancelled "plain BC = C.14" rule: 601 Sunny, 606 Arup, 620 Hamza, 613/624 Moidul -> recheck only if owner resends papers.
