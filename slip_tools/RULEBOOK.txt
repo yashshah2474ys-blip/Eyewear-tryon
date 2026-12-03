@@ -101,3 +101,8 @@ PARTIES
 - If a lens/power exists ONLY in a Marco tab (e.g. minus-sph BRC prog / PG prog), it goes to Marco.
 - Opposite axis (minus cyl x180 / plus cyl x90) -> OPP tab. Cross x45/x135 KT -> MARCO CROSS KT HC.
 - ALL slips (big or normal): go PAGE BY PAGE, raise every doubt on that page. Staff-missed: owner decides; most are "not supposed to be given" (repeat orders, plain BC/C.14). Keep a stock-difference list for the end.
+
+[03-12 additions]
+- Party = ONLY what is written on the paper. Never carry a party from an earlier slip. "Vardhaman" alone = VARDHAMAN CANNING STREET; Vardhaman Bhusawal only when Bhusawal is written.
+- Split circled numbers on one line (e.g. 8½ + 1½) = ASK the owner, do not assume the sum even if totals match.
+- In replies always name the ITEM (lens name) for every party, e.g. Anas = Marco LR BRC Blue Prog HMC (+) / Marco LR BRC Prog HMC Gold.

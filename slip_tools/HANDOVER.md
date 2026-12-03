@@ -35,7 +35,7 @@
 - VERIFIED 03-12 13:20: 625 ANIL CHENNAI 31/195, 626 KOHINOOR 22/119, 627 VARDHAMAN BHUSAWAL 12/100. batch1 trashed.
   On hold: Anil compound prog HC (Marco Comp Prog HC (+) x180 +1.50/+1.75 +0.50 A+2.50) - owner to ask boss.
   Next batch: 03-12 batch2.
-- 03-12 batch2 uploaded (17Hxj7hE3R_BeOh12yzREFTaIfPWG6yON): VARDHAMAN BHUSAWAL cyl KT 395 (36 lines), M.M CANING ST 12.5 (19 lines).
+- 03-12 batch2 (Vardhaman+M.M) was uploaded with WRONG party (Bhusawal) and trashed before loading. Party = VARDHAMAN CANNING STREET.
   Ready in scratchpad, not uploaded: Anas blue (53 lines, 150) then Anas gold (56 lines, 151, slip = Anas no).
   Tapan Saha: open doubts (cyl BRC KT read 80 vs staff 76.5; PG BRC minus read 17 vs staff 20.5).
 - Reading: "A+2.00 TO 1/2 A+3.00" = every add in range, qty each; staff dot/tick each add written in blue. "e"/circled e = C = Connect.
