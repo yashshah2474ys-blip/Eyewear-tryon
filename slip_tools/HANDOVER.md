@@ -51,6 +51,6 @@
   629 M.M CANING ST, 630 A.ONE OPTICAL /ANAS (301), 631 TAPAN SAHA (216). Next batch: 03-12 batch8.
   Open: Anil 625 compound prog HC (Marco Comp Prog HC (+) x180 +1.50/+1.75 +0.50 A+2.50) - owner asking boss.
 - batch8 mahasin uploaded (MAHASIN STOCK, new slip, 46 lines / 36.5 prs, papers 18-20/11). Page 3 lists = nothing given (owner).
-- PENDING after batch8 verify (batch9): add to Mahasin slip -> Marco Poly PG BRC Blue Prog +0.75 A+1.75 1; Marco Cyl PG BRC KT -0.50 x90 A+1.25 1/2;
+- ON HOLD (only when owner says staff gave): add to Mahasin slip -> Marco Poly PG BRC Blue Prog +0.75 A+1.75 1; Marco Cyl PG BRC KT -0.50 x90 A+1.25 1/2;
   Marco Cyl PG BRC KT +0.25 x180 A+2.25 2 (owner asked staff to give).
-  STOCK DIFFERENCE (OUT): Marco PG BRC KT HMC (-) -2.00 A+1.50 1, -2.00 A+2.75 1/2 (not physically there).
+  NEXT after batch8 verify: STOCK DIFFERENCE (OUT): Marco PG BRC KT HMC (-) -2.00 A+1.50 1, -2.00 A+2.75 1/2 (not physically there).
