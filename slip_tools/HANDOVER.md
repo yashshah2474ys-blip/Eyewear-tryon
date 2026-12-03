@@ -70,3 +70,5 @@
 - 638 posted as HARVAL but is HARUN -> owner to rename in sheet.
 - batch13 uploaded (id 1C2ZyJvStFL59pAOF-ckPnsvEi_0mgUI0): 32 lines 123 prs. JEET 9, SUNNY +11 (601), RIYAAZ +5 (604), GUPTA SILIGURI 8, SUDARSHAN 58, KANAIYA AHMEDABAD 32.
 - Owner suspects earlier mistakes. Slips 600-624 C.14 BRC SV lines may have used the cancelled "plain BC = C.14" rule: 601 Sunny, 606 Arup, 620 Hamza, 613/624 Moidul -> recheck only if owner resends papers.
+- VERIFIED batch13: 641 JEET 9, 642 GUPTA SILIGURI 8, 643 SUDARSHAN 58, 644 KANAIYA AHMEDABAD 32, SUNNY +11 (601), RIYAAZ +5 (604), STOCK DIFFERENCE IN 2.5. batch13 trashed. Nothing pending in Drive.
+- Owner: keep 638 as HARVAL (do not rename).
