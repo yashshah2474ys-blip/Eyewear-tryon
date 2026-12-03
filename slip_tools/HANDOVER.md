@@ -22,3 +22,10 @@
 - Today's same-day slips: SUNNY 490, MUNNA 500, RIAZ 504, MOIDUL 505, YUSUF 510.
 - Nothing pending. Next job: RAJ RANCHI, 13 pages mixed items -> read 3-4 pages at a time, hold, match packing slip,
   then upload in parts of ~60 lines (part 1 = new slip, later parts slip = that number). Next batch number: batch67.
+
+## State at 03-12 (checked 03-12 ~13:00)
+- Repo RULEBOOK.txt synced to Drive "CLAUDE RULEBOOK - slip reading v4" (adds Raj Optical rules).
+- _HISTORY last posted: slip 624 MOIDUL, 03-12 12:49 (21 lines, 173 prs). Before it: 623 M.M CANING ST 12:44.
+- Today's slips so far (03-12): SUNNY 601, RIYAAZ 604, MOIDUL 613 + 624, MUNNA 615 (YUSUF / ASGAR none yet).
+- No CLAUDE SLIP batch CSV pending in Drive (last Claude batch file = "28-11 uppar part09", trashed).
+- Next slip no. will be 625.
