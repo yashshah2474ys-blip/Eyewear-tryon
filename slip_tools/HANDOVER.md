@@ -46,3 +46,7 @@
 - VERIFIED 13:56: 630 A.ONE OPTICAL /ANAS part1 (blue 53/150). batch5 anas part2 (gold 56/151, slip 630) uploaded. Then Tapan p1 (new) + p2. Tapan PG BRC -5.00 = 1.5 (owner).
 - VERIFIED 14:02: 630 Anas part2 (gold 56/151) -> Anas total 301. batch6 tapan part1 (60 lines/98.5, new slip) uploaded; part2 67 lines/117.5 -> slip = Tapan no.
 - VERIFIED 14:08: 631 TAPAN SAHA part1 60/98.5. batch7 tapan part2 (67/117.5, slip 631) uploaded.
+- VERIFIED 14:15: 631 TAPAN SAHA part2 67/117.5 -> Tapan total 216. batch7 trashed. Nothing pending in Drive.
+  Today's slips by Claude: 625 ANIL CHENNAI, 626 KOHINOOR, 627 VARDHAMAN BHUSAWAL, 628 VARDHAMAN CANNING STREET,
+  629 M.M CANING ST, 630 A.ONE OPTICAL /ANAS (301), 631 TAPAN SAHA (216). Next batch: 03-12 batch8.
+  Open: Anil 625 compound prog HC (Marco Comp Prog HC (+) x180 +1.50/+1.75 +0.50 A+2.50) - owner asking boss.
