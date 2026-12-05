@@ -77,3 +77,4 @@
 - Owner's staff totals for slip 577: Connect BRC SV HMC 103, Orbit BRC SV HMC 30.5. Sheet: Connect 101.5, Orbit 30.5 (match).
 - Connect short 1.5: owner says -3.50 -0.75 (E36) staff gave 3, sheet had 2 -> +1 pair.
 - batch14 uploaded (Drive id 1sTyvzf_7fLAdB7cSEdpFSjGBhlYgzpXS): COUNTER STOCK slip 577, Connect BRC SV HMC E36 -3.50 -0.75, +1. Remaining 0.5 gap in Connect still unexplained.
+- CORRECTION: owner says staff Connect total = 101.5 = sheet. Slip 577 matches (Connect 101.5, Orbit 30.5). batch14 trashed unloaded. No change needed. Do not upload fixes before the owner confirms a mismatch.
