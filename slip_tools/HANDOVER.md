@@ -72,3 +72,8 @@
 - Owner suspects earlier mistakes. Slips 600-624 C.14 BRC SV lines may have used the cancelled "plain BC = C.14" rule: 601 Sunny, 606 Arup, 620 Hamza, 613/624 Moidul -> recheck only if owner resends papers.
 - VERIFIED batch13: 641 JEET 9, 642 GUPTA SILIGURI 8, 643 SUDARSHAN 58, 644 KANAIYA AHMEDABAD 32, SUNNY +11 (601), RIYAAZ +5 (604), STOCK DIFFERENCE IN 2.5. batch13 trashed. Nothing pending in Drive.
 - Owner: keep 638 as HARVAL (do not rename).
+
+## 05-12 Counter Stock 577 check
+- Owner's staff totals for slip 577: Connect BRC SV HMC 103, Orbit BRC SV HMC 30.5. Sheet: Connect 101.5, Orbit 30.5 (match).
+- Connect short 1.5: owner says -3.50 -0.75 (E36) staff gave 3, sheet had 2 -> +1 pair.
+- batch14 uploaded (Drive id 1sTyvzf_7fLAdB7cSEdpFSjGBhlYgzpXS): COUNTER STOCK slip 577, Connect BRC SV HMC E36 -3.50 -0.75, +1. Remaining 0.5 gap in Connect still unexplained.
