@@ -117,3 +117,4 @@ PARTIES
 - Jit/Jeet = JEET. Sudershan (Malda) = SUDARSHAN.
 - NEVER guess an item from a rule when the paper says otherwise. If the paper doesn't say it, ask.
 - BEFORE UPLOAD, show per party a table: full ITEM name per line + tag "written on paper" or "my rule/guess". Any "my rule/guess" item = ASK the owner first, never pick it. Owner checks item names against the paper + packing totals (owner asked 03-12: he only caught errors by reading item names).
+- LIMIT SAVING (owner 07-12): do NOT download/check the sheet on my own. Ask the owner first ("is it loaded?"). Download only when he says it is loaded, or for cell lookups when building a batch. Put several confirmed parties into ONE file. Confirm party by party, one doubt at a time.
