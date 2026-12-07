@@ -85,3 +85,6 @@
 - 41 lines, 739 prs = packing slip. Connect BRC KT HMC 343 (plano +1.00..+2.50 = 250 with +2.25 given 10, + 93 plus-sph lines), Marco BRC KT HMC (+) 10 (+0.50 A+1.75, owner confirmed), Connect BRC SV (-) 303 + (+) 40, Orbit (-) -4.25 x10, -6.00 x3 (owner confirmed) + (+2.00) 15, C.14 BRC SV (+0.25) 15.
 - Owner wants PARTY-WISE confirmation (one party at a time). Waiting on owner for: Guddu Bhai (minus 45 vs card 40), Moidul (item unclear), Manoj Hajipur (ready), C-STOCK card (party? messy), Gupta Siliguri (BRC Blue prog c doubt).
 - Keep staff-missed Bengal KT (+) not-given list (owner has not said which are not supposed).
+- VERIFIED batch15: slip 688 BENGAL CHASMAWALA 739 (all lines). batch15 trashed.
+- batch16 uploaded (title "CLAUDE SLIP 07-12 batch16 ..."): 42 lines. MANOJ HAJIPUR 250, GUDDU BHAI 56, MOIDUL 1 (C.14 BRC Double Coating -2.00 -2.50), GUPTA SILIGURI 22, YUSUF 15.5 (card; "C-STOCK" note ignored, N marks ignored). All new slips (no Moidul/Yusuf slip yet on 07-12). Expect 1 stock difference: Eco Cyl KT HC ×135 -1.00 A+2.50 (0 stock).
+- Owner prefers: party-wise confirmation, ONE file with several parties, less uploads. Not-given lines: Yusuf card ½ -0.50 -0.25 had x (C.14 BRC SV stock 4) - owner has not said.
