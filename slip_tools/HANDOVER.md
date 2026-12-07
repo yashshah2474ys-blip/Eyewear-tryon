@@ -80,3 +80,8 @@
 - CORRECTION: owner says staff Connect total = 101.5 = sheet. Slip 577 matches (Connect 101.5, Orbit 30.5). batch14 trashed unloaded. No change needed. Do not upload fixes before the owner confirms a mismatch.
 - Owner: D12 half pair in Connect was cancelled by him by mistake. Asked to add both lines. batch14 uploaded again: COUNTER STOCK slip 577, Connect BRC SV HMC E36 -3.50 -0.75 +1, D12 -0.50 -0.50 +0.5 (total Connect -> 103). Verify after owner loads.
 - batch14 FAILED to open slip 577 (old slip, loader only adds to recent slips). Trashed. Owner enters the 2 lines (E36 -3.50 -0.75 +1, D12 -0.50 -0.50 +0.5) manually. Nothing pending in Drive. Lesson: loader can't add to old slips; tell owner up front.
+
+## 07-12 Bengal Chasmawala (new slip) - batch15 uploaded (Drive id: see Drive title "CLAUDE SLIP 07-12 batch15")
+- 41 lines, 739 prs = packing slip. Connect BRC KT HMC 343 (plano +1.00..+2.50 = 250 with +2.25 given 10, + 93 plus-sph lines), Marco BRC KT HMC (+) 10 (+0.50 A+1.75, owner confirmed), Connect BRC SV (-) 303 + (+) 40, Orbit (-) -4.25 x10, -6.00 x3 (owner confirmed) + (+2.00) 15, C.14 BRC SV (+0.25) 15.
+- Owner wants PARTY-WISE confirmation (one party at a time). Waiting on owner for: Guddu Bhai (minus 45 vs card 40), Moidul (item unclear), Manoj Hajipur (ready), C-STOCK card (party? messy), Gupta Siliguri (BRC Blue prog c doubt).
+- Keep staff-missed Bengal KT (+) not-given list (owner has not said which are not supposed).
