@@ -88,3 +88,9 @@
 - VERIFIED batch15: slip 688 BENGAL CHASMAWALA 739 (all lines). batch15 trashed.
 - batch16 uploaded (title "CLAUDE SLIP 07-12 batch16 ..."): 42 lines. MANOJ HAJIPUR 250, GUDDU BHAI 56, MOIDUL 1 (C.14 BRC Double Coating -2.00 -2.50), GUPTA SILIGURI 22, YUSUF 15.5 (card; "C-STOCK" note ignored, N marks ignored). All new slips (no Moidul/Yusuf slip yet on 07-12). Expect 1 stock difference: Eco Cyl KT HC ×135 -1.00 A+2.50 (0 stock).
 - Owner prefers: party-wise confirmation, ONE file with several parties, less uploads. Not-given lines: Yusuf card ½ -0.50 -0.25 had x (C.14 BRC SV stock 4) - owner has not said.
+
+## 07-12 (second wave) status
+- batch16 + batch17 VERIFIED (slips 689 Manoj Hajipur, 690 Guddu Bhai, 691 Moidul, 692/694 Gupta Siliguri, 693 Yusuf, 695 stock difference). Loader keeps ONE line per (party, cell) per file: never two lines with the same party+tab+cell in one file, merge qty (Yusuf ECO CYL KT HC x90 -1.25 lost 6 pairs this way).
+- batch18 (Moidul +54 on 691, Yusuf x6 fix on 693, Sudarshan 14, Riaz 5) was loaded by the owner; NOT verified by me (owner said no more help). Drive files for batch16-18 trashed.
+- Gupta auto stock-difference IN earlier: 667 MARCO CYL PG PROG HC x90 -0.75 A+1.25, 666 C.14 BRC SV HMC -0.75 -0.75.
+- On hold: Mahasin 632 add-ons, Anil 625.
