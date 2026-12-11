@@ -27,6 +27,8 @@ Then staff tick the printed order sheets; their handwritten corrections are appl
    - Item 6 BRC green prog – 17,812 prs
    - Green plano lot – 2,000 prs
    - Blue plano lot 72mm – 1,000 prs
+   - **REMEMBER (11 Dec):** Item 6 = two lots, 10,801 + 7,011 = 17,812 prs. From the SMALL lot (7,011) the owner already gave 30 prs Plano ADD 1.00 + 30 prs Plano ADD 1.25 (60 prs). Deduct these when the lot is added. Not adding anything now; owner will say when. Still unknown: were the 60 prs already sold on slips (then they are out of current stock), EZRA vs 56 NO.
+   - Factory rates seen in "ki ord": plus comp BRC prog HMC green 7.5 RMB (+0.6 for the 3+1 range, up to 2+1 range = 7.5); plus comp prog HC 6.5 (+0.6 for 3+1).
 3. Boss report at the end: list of shorts (so far item 4: 7 prs) / extras / power changes.
 
 ## Accounts (Intact, LedgerOptical.mdb) – side project, paused
