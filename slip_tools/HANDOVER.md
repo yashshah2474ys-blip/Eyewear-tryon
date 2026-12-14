@@ -22,3 +22,13 @@
 - Today's same-day slips: SUNNY 490, MUNNA 500, RIAZ 504, MOIDUL 505, YUSUF 510.
 - Nothing pending. Next job: RAJ RANCHI, 13 pages mixed items -> read 3-4 pages at a time, hold, match packing slip,
   then upload in parts of ~60 lines (part 1 = new slip, later parts slip = that number). Next batch number: batch67.
+
+## STATE 14 Dec 2026 (update every time work changes; owner asked for this)
+- Tools: stock sheet is read/changed via the Google Drive tools + Apps Script one-offs in the owner's Drive. Do NOT use Zapier (owner objected). Every file/script goes to Drive, tell the name, delete after owner verifies.
+- Pending, waiting on owner:
+  1. Photo of the PG BRC HMC -6/-4 sheet (new goods) - not received yet (14 Dec).
+  2. SCRIPT fixMarcoPgBrcHmc (Drive Doc 1wryrpLo8li_ty0AncWg1NaNNA6qjQIp5xvNDZrRTh-I): fixes MARCO PG BRC HMC tab - frozen header row 4 only showed cyl 0-2.00 (grid now goes to -4.00 in B:R and W:AM) and the "use OUT / IN" warning fired for cyl -2.25..-4.00 (protection exceptions only covered B:J / W:AE). Owner is running it; then CHECK the tab and DELETE the script from Drive.
+  3. BRC green prog lot (item 6, 17,812 prs = 10,801 + 7,011): not added. 30 prs Plano ADD 1.00 + 30 prs Plano ADD 1.25 already given from the 7,011 lot -> deduct when added. Need: EZRA or 56 NO, and were the 60 prs already sold on slips.
+  4. Print sheet done: Eco Cyl KT HC 180/90 blank + stock (Drive PDF "PRINT Eco Cyl KT HC 180-90 only..."), delete when owner says printed.
+- Factory rates seen: plus comp BRC prog HMC green 7.5 RMB (+0.6 for 3+1 range), plus comp prog HC 6.5 (+0.6). Landed cost needs owner's RMB rate and freight/duty.
+- Intact: owner will update November, then upload new ledger file for a check + redo of the sales analysis.
