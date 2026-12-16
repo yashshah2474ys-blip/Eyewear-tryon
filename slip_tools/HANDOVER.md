@@ -48,3 +48,12 @@
 - Loader time-out: check _HISTORY for the slip, trash posted files, new file for the remainder only.
 - Apps Script run from the editor: avoid Yes/No dialogs (they time out); use toast.
 - Drive: PRINT PDFs still to delete when owner says printed.
+
+## Update 16-12 (evening): Ali Farwah slip 958 pages 5-6 + Raj/President
+- Raj slip 978 final corrections loaded (Connect KT F12 +2, PG KT F16 +3). President slip 982 loaded (49 lines, 28.5 pairs).
+- Ali Farwah slip 958 extra pages (plano/HC KT/BRC KT/cyl/SV grids) loaded in parts A-G + F + minus-KT 1.5 pair. Slip 958 total = 2136.5 = packing slip.
+- Rules learned: BRC column cell marks matter per cell: "c14" = C.14, "OR" = Orbit, plain "c" = Connect. Never apply a mark to the whole column.
+- Packing slip: Choice goes to Connect; Connect/Marco/C.14 blue prog stock is one pool (brand mismatch on packing slip is fine).
+- Wrong-tab correction recipe: script puts stock back (IN rows), second script takes wrong rows off the slip and cancels fake auto-adjust STOCK DIFFERENCE lines. Scripts used toast only.
+- Pending: stock-difference file for staff-missed (Bird SV HC, cyl KT, Connect KT HC cells) waiting for owner to load; Dark PG SV HC and Marco BRC Blue staff-missed NOT posted (owner awaiting staff reply).
+- Drive cleanup pending (owner to say): PRINT PDFs, SCRIPT fixMarcoF10 v2, fixC14, fixC14b2 docs.
