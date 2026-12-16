@@ -38,3 +38,13 @@
 - ALI FARWAH big slip, page by page (owner's choice). Page 1 (Plano+Cyl grid, 491.5 prs, all column totals matched staff) split into 3 batch files: partA (Connect BRC SV HMC + Dark PG SV HC, 64 lines, slip new, slip_id ALI1) UPLOADED to Drive "CLAUDE SLIP 16-12 ali farwah page1 partA", waiting for owner to load. Then partB (Marco BRC Blue HMC 19 + Marco PG BRC HMC 32 lines, slip = number opened by partA), then partC (Marco PG BRC Blue HMC 32 lines). Verify each in _HISTORY before the next. Pages 2-4 + 2-4 later pages go onto the same slip.
 - Column map on this paper: BRC=Connect BRC SV HMC (ch=Choice=Connect), B-BLUE with "Marco" written = Marco BRC Blue HMC, PG = Dark PG SV HC, BRC PG = Marco PG BRC HMC, B-BLUE PG = Marco PG BRC Blue HMC, HC = Bird SV HC (not given).
 - Owner loads partA himself, no check needed by Claude; waits for "loaded" + next picture. In partB: put Marco BRC Blue HMC -3.25 / cyl 0.00 (stock shows 2) as a SEPARATE slip, party STOCK DIFFERENCE, qty 2; -5.25 B-Blue = 2.5 prs given (already in partB). Page 1 B-BLUE x lines still staff-missed: -1.75 (stock 19.5), -4.75 (stock 6).
+
+## Update 16-12 (Ali Farwah + Raj Optical)
+- Ali Farwah slip 958: pages 1-4 + missed items + stock differences all loaded. DONE.
+- Raj Optical slip 978: all 12 order pages loaded (pages1-2, 3-4, 5-6, 7-8, 9-10, 11-12) + Connect KT 2-pair correction (F12 now 5 pairs).
+- Raj rules: red tick + "Paul" = other godown, NOT deducted, counts only toward staff page total and packing slip. Staff names (Dipak, Dip, Deepak, Jam) ignored. Staff page totals match when Paul lines are included.
+- Packing slip 384.5 = 308 deducted (+2 Connect KT) + Paul/other godown. Open: packing slip shows (-) PG BRC KT Marco 14.5, posted 11.5 (3 short); owner said -1.25 Add +1.75 (E16) NOT given. Unresolved difference, ask staff.
+- Fixes this day: PG KT HC (hardcode, no BC) = DARK PG KT HC (-), not MARCO PG BRC KT. Wrong Marco F10 posting reversed with script fixMarcoF10 v2 (put-back lines in _HISTORY).
+- Loader time-out: check _HISTORY for the slip, trash posted files, new file for the remainder only.
+- Apps Script run from the editor: avoid Yes/No dialogs (they time out); use toast.
+- Drive: PRINT PDFs still to delete when owner says printed.
