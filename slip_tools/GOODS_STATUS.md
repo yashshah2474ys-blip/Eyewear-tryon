@@ -37,4 +37,4 @@ Then staff tick the printed order sheets; their handwritten corrections are appl
 - Owner was to test it at home and revert. Not confirmed yet. Real file never touched.
 
 
-**Matrix on request:** run `python3 -I slip_tools/prog_matrix.py <goods.xlsx export> <out.xlsx>` (GIVEN_* tables inside hold every pair given; update them when the owner gives more, then print to PDF and upload to Drive). Current: LESS set 351 given, 6,660 left; HIGHER set 8 given, 10,793 left.
+**Matrix on request:** run `python3 -I slip_tools/prog_matrix.py <goods.xlsx export> <out.xlsx>` (GIVEN_* tables inside hold every pair given; update them when the owner gives more, then print to PDF and upload to Drive). Current: LESS set 352 given (incl. 28 Dec: Plano ADD 1.50 = 1), 6,659 left; HIGHER set 8 given, 10,793 left.
