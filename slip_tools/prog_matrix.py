@@ -13,6 +13,8 @@ _jit = {0.0: [10,20,20,20,20,20,20,0,0], .25: [3,0,0,0,0,5,5,5,2], .5: [3,0,0,0,
 for s, row in _jit.items():
     for a, q in zip(ADDS, row):
         if q: GIVEN_LESS[(s, a)] = GIVEN_LESS.get((s, a), 0) + q
+for k in [(0.5, 1.0), (0.5, 1.25), (0.75, 2.0), (1.0, 1.25), (1.25, 1.5), (1.25, 1.75), (1.25, 2.0), (1.5, 1.75), (1.5, 2.0), (1.75, 1.5), (1.75, 2.25)]:  # 28 Dec slip BRC PROG, 11 ticked lines x 2 prs
+    GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + 2
 for k, q in {(0.25, 1.25): 5, (0.5, 1.25): 5, (2.0, 2.0): 2}.items():   # staff-missed pairs, owner said deduct
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 thin = Side(style='thin'); B = Border(left=thin, right=thin, top=thin, bottom=thin)
