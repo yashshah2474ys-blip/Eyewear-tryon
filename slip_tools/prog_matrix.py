@@ -15,6 +15,11 @@ for s, row in _jit.items():
         if q: GIVEN_LESS[(s, a)] = GIVEN_LESS.get((s, a), 0) + q
 for k in [(0.5, 1.0), (0.5, 1.25), (0.75, 2.0), (1.0, 1.25), (1.25, 1.5), (1.25, 1.75), (1.25, 2.0), (1.5, 1.75), (1.5, 2.0), (1.75, 1.5), (1.75, 2.25)]:  # 28 Dec slip BRC PROG, 11 ticked lines x 2 prs
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + 2
+_saha = {(0.0, 1.5): 20, (0.0, 1.75): 10, (0.25, 1.25): 6, (0.5, 2.25): 10, (0.75, 1.0): 3, (0.75, 1.25): 3, (0.75, 1.75): 10, (0.75, 2.0): 5,
+         (0.75, 2.25): 5, (1.0, 2.25): 10, (1.0, 2.5): 6, (1.25, 1.5): 2, (1.25, 1.75): 4, (1.25, 2.0): 7, (1.75, 1.5): 4, (1.75, 1.75): 4,
+         (1.5, 1.5): 3, (1.5, 1.75): 2, (2.0, 2.25): 3, (2.0, 2.5): 5}   # 29 Dec slip, 122 prs (staff column totals 46+44+19+13)
+for k, q in _saha.items():
+    GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 for k, q in {(0.25, 1.25): 5, (0.5, 1.25): 5, (2.0, 2.0): 2}.items():   # staff-missed pairs, owner said deduct
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 thin = Side(style='thin'); B = Border(left=thin, right=thin, top=thin, bottom=thin)
