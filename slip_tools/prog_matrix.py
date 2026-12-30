@@ -22,6 +22,8 @@ for k, q in _saha.items():
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 for k, q in {(0.25, 1.25): 5, (0.5, 1.25): 5, (2.0, 2.0): 2}.items():   # staff-missed pairs, owner said deduct
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
+for k, q in {(0.0, 1.0): 2, (0.0, 1.25): 2, (0.0, 1.5): 5, (0.0, 1.75): 3, (0.0, 2.0): 5, (0.0, 2.25): 3, (0.0, 2.5): 3, (2.0, 2.0): 2, (1.5, 2.0): 2}.items():   # 30 Dec, owner: lower set
+    GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 thin = Side(style='thin'); B = Border(left=thin, right=thin, top=thin, bottom=thin)
 lgt = PatternFill('solid', fgColor='F2F2F2'); yel = PatternFill('solid', fgColor='FFF2A8')
 def build(wb, src, name, title, r0, r1, ded):
