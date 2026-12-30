@@ -84,3 +84,9 @@ PARTIES
 [29-12 additions]
 - On prog/lot slips a line like "7A+2.00" = 7 PAIRS, A = ADDITION, ADD +2.00. The A there is NOT the Air envelope.
 - Block header above the lines (e.g. +1.25) = SPH. Staff column totals written on the paper (e.g. 46/44/19/13) are the check for the ticked lines.
+
+[30-12 additions]
+- Packing slip = one line per product with pairs and the envelope in brackets (Air, Eco, Bird, London). Totals per product must equal my ticked lines per tab; grand total must match.
+- "London" or "Eco" written on a compound line = both go to the same ECO COMP KT HC tab. Not a problem, no question needed.
+- Packing slip may show a rounded range power (e.g. -4.00 sph for -3.50, -5.00 for -4.50). Trust the order slip power.
+- Ticked AND star/dot at the right = given. Left alpha/loop without a right dot = not given. A struck line with X = not given.
