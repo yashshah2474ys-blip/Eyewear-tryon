@@ -28,6 +28,8 @@ for k, q in {(0.0, 1.75): 1, (0.0, 1.0): 10, (0.0, 1.5): 30, (0.0, 2.0): 30}.ite
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 for k, q in {(0.0, 1.5): 10, (0.75, 1.25): 10, (0.75, 1.75): 10, (0.75, 2.0): 10}.items():   # 01 Jan kohinoor, lower set
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
+for k, q in {(0.0, 1.0): 20, (0.0, 1.25): 20, (0.0, 1.5): 4, (0.0, 2.5): 5, (0.25, 1.25): 5, (0.5, 1.25): 9, (0.5, 2.25): 2, (0.75, 1.25): 5, (1.0, 1.25): 2, (1.25, 1.75): 10, (1.25, 2.0): 5, (1.5, 1.75): 10, (1.75, 1.75): 2, (1.75, 2.0): 3, (2.0, 1.75): 1, (2.25, 2.25): 1}.items():   # 01 Jan staff stock list 104 prs, lower set
+    GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 thin = Side(style='thin'); B = Border(left=thin, right=thin, top=thin, bottom=thin)
 lgt = PatternFill('solid', fgColor='F2F2F2'); yel = PatternFill('solid', fgColor='FFF2A8')
 def build(wb, src, name, title, r0, r1, ded):
