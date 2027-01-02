@@ -69,7 +69,7 @@ def build(wb, src, name, title, r0, r1, ded):
     ws.sheet_properties.pageSetUpPr = PageSetupProperties(fitToPage=True)
     return before, given, sum(colt)
 # 02 Jan, lower set (owner): BRC prog, 9 prs
-for k, q in {(1.5, 1.0): 3, (0.0, 1.0): 3, (0.0, 1.25): 3}.items():
+for k, q in {(1.5, 1.5): 3, (0.0, 1.0): 3, (0.0, 1.25): 3}.items():
     GIVEN_LESS[k] = GIVEN_LESS.get(k, 0) + q
 if __name__ == '__main__':
     src = openpyxl.load_workbook(sys.argv[1], data_only=True)['ff order']
