@@ -56,3 +56,7 @@
 - One paper = ONE slip. When a paper is split into several files, parts 2, 3... must carry the slip number of part 1 in the `slip` column (not `new`). Read part 1's number from the history after it loads.
 - If the paper must go in one slip, split only AFTER part 1 is loaded, or keep it to one file.
 - Before trashing or replacing any waiting file, check the history first: the owner may have loaded it already.
+
+## 11. Same-day slip rule (owner, 2 Jan)
+- Staff parties: UPPAR STOCK, SUNNY, COUNTER STOCK, ASGAR, RIAZ, YUSUF. Same day = ALWAYS the same slip. Put that day's slip number in the `slip` column. Never open a new one.
+- Any other party that already has a slip today: ASK the owner one line - "new slip or same slip?" - before making the file.
