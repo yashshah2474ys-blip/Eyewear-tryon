@@ -58,5 +58,5 @@
 - Before trashing or replacing any waiting file, check the history first: the owner may have loaded it already.
 
 ## 11. Same-day slip rule (owner, 2 Jan)
-- Staff parties: UPPAR STOCK, SUNNY, COUNTER STOCK, ASGAR, RIAZ, YUSUF, MAHASIN STOCK. Same day = ALWAYS the same slip. Put that day's slip number in the `slip` column. Never open a new one.
+- The owner's staff/stock parties (list kept in the Drive checklist, not in the repo): same day = ALWAYS the same slip. Put that day's slip number in the `slip` column. Never open a new one.
 - Any other party that already has a slip today: ASK the owner one line - "new slip or same slip?" - before making the file.
