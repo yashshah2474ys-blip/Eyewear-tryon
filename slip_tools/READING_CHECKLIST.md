@@ -47,3 +47,7 @@
 ## 8. Routing rules (owner, 2 Jan)
 - "PG KT HC" plus sph: the whole range +0.25 to +6.00 is in DARK PG KT HC (+) (the tab has rows up to +6.00). Marco PG BRC KT HMC (+) only goes up to +3.00 and is for "blue cut PG KT" lines. Look at the tab rows before deciding a tab; never assume a range.
 - Plain "blue cut HMC" with nothing else written (just a tick) goes to ORBIT BRC SV HMC. If C14 / Color 14 / Super / S / C/S is written it goes to C.14 BRC SV HMC. Only "blue cut blue" goes to Blue tabs.
+
+## 9. Grid sheets (owner, 2 Jan)
+- On a printed grid sheet, a cell like "3 (tick) 1/2" or "2 (tick) 1.5" means: the number is what was ORDERED, the small note after the tick is what was GIVEN (1/2, 1.5). Never add them up and never use the ordered number.
+- Sheet totals written in the margin or at the bottom must equal the ticked cells. Use them as the check.
