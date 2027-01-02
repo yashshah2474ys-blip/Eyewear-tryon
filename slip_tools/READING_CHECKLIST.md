@@ -51,3 +51,8 @@
 ## 9. Grid sheets (owner, 2 Jan)
 - On a printed grid sheet, a cell like "3 (tick) 1/2" or "2 (tick) 1.5" means: the number is what was ORDERED, the small note after the tick is what was GIVEN (1/2, 1.5). Never add them up and never use the ordered number.
 - Sheet totals written in the margin or at the bottom must equal the ticked cells. Use them as the check.
+
+## 10. Multi-part files and slip numbers
+- One paper = ONE slip. When a paper is split into several files, parts 2, 3... must carry the slip number of part 1 in the `slip` column (not `new`). Read part 1's number from the history after it loads.
+- If the paper must go in one slip, split only AFTER part 1 is loaded, or keep it to one file.
+- Before trashing or replacing any waiting file, check the history first: the owner may have loaded it already.
