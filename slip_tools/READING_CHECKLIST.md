@@ -60,3 +60,13 @@
 ## 11. Same-day slip rule (owner, 2 Jan)
 - The owner's staff/stock parties (list kept in the Drive checklist, not in the repo): same day = ALWAYS the same slip. Put that day's slip number in the `slip` column. Never open a new one.
 - Any other party that already has a slip today: ASK the owner one line - "new slip or same slip?" - before making the file.
+
+## 12. Staff handwriting (learned 2 Jan, from the Yusuf / Sunny / Kiran papers)
+- A line with ADD and "B/C HMC" (blue cut) and NO word "prog" = KT (Connect BRC KT HMC). Progressive only when "prog" is written. Never assume prog.
+- "PG H/C" with an ADD = PG KT HC (Dark). "PG B/C" sph only = Marco PG BRC HMC.
+- A number in brackets or circled beside a line = pairs GIVEN (it overrides the number at the front). Example: "2 ... (1)" = 1 given.
+- A plain written count beside a line on a packing paper (Kiran style: 10P, 3P, 36, 40) = pairs given. "1B" with a circled number under it: the circled number is the pairs (no box size guessing).
+- Circled letters name the brand envelope: C = Connect, M = Marco, D = Dark, "M/C" = Marco or Connect (use the cell that has stock). "N" = not yet known (ask once).
+- "nahi hua" = NOT done. A tick AND a dot = given. Open ring or x = not given.
+- A number written as a total (e.g. "14 pcs") belongs to that one paper only. Check it paper by paper.
+- Sunny / Yusuf same-day rule (section 11) always applies; slip column = that slip.
