@@ -29,3 +29,10 @@
 - Ask only real doubts, one line each. No long explanations. Owner has a limited plan.
 - After the owner says it is loaded: check _HISTORY once, trash posted files, then reply. No messages in between.
 - Staff-missed with stock -> STOCK DIFFERENCE file (owner has said: put all of them).
+
+## 6. Owner's words (2 Jan, learn these)
+- ARC = HMC (anti-reflection coat). HC = hard coat. "KT ARC" is not a reason to change the tab.
+- "Blue cut ARC" = BRC SV HMC (plain blue cut). "Blue cut Blue ARC" = BRC BLUE. They are different tabs.
+- "PG KT" with a minus sph only = DARK PG KT HC (-). Plus sph only = DARK PG KT HC (+).
+- A "not given" line still must be stock-checked in EVERY plausible tab of that lens (all brands: Connect, Orbit, C.14, Marco). Report any with stock>0. Never say "no cell" - the block label can differ (DARK CROSS COMP PG KT HC uses block 'x STD', so search without the axis).
+- Lines without a packing paper: the staff writes the total on the slip. Use it as the check.
