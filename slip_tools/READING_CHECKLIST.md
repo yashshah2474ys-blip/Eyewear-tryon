@@ -45,5 +45,5 @@
 - Dark Cross Comp PG KT HC axis label 'x STD' in the sheet: known quirk, owner will fix later. Search without the axis.
 
 ## 8. Routing rules (owner, 2 Jan)
-- PG KT plus sph: up to +3.00 goes to DARK PG KT HC (+). From +3.50 up to +6.00 goes to the Marco PG KT tab (check the tab list for the Marco PG KT / PG BRC KT tab).
-- Plain "blue cut HMC" with nothing else written goes to ORBIT BRC SV HMC. If "Color 14" (C14, Super, S, C/S) is written it goes to C.14 BRC SV HMC. Only "blue cut blue" goes to Blue tabs.
+- "PG KT HC" plus sph: the whole range +0.25 to +6.00 is in DARK PG KT HC (+) (the tab has rows up to +6.00). Marco PG BRC KT HMC (+) only goes up to +3.00 and is for "blue cut PG KT" lines. Look at the tab rows before deciding a tab; never assume a range.
+- Plain "blue cut HMC" with nothing else written (just a tick) goes to ORBIT BRC SV HMC. If C14 / Color 14 / Super / S / C/S is written it goes to C.14 BRC SV HMC. Only "blue cut blue" goes to Blue tabs.
