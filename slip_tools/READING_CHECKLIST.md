@@ -36,3 +36,10 @@
 - "PG KT" with a minus sph only = DARK PG KT HC (-). Plus sph only = DARK PG KT HC (+).
 - A "not given" line still must be stock-checked in EVERY plausible tab of that lens (all brands: Connect, Orbit, C.14, Marco). Report any with stock>0. Never say "no cell" - the block label can differ (DARK CROSS COMP PG KT HC uses block 'x STD', so search without the axis).
 - Lines without a packing paper: the staff writes the total on the slip. Use it as the check.
+
+## 7. Envelopes / brands (owner, 2 Jan)
+- "Blue cut ARC" (BRC SV HMC) has 3 envelopes: Color 14, Orbit, Connect. "Blue cut Blue" has 2: Marco and 1.56 (Connect 1.56).
+- Staff writes the envelope on the slip. Color 14 only when written "Color 14" or "Super" / "S" / "S/C".
+- "Super" or "S" = Color 14 envelope. "Chalu" = Connect / Orbit (the rest).
+- For a not-given line: check Connect and Orbit (chalu) only, and Color 14 only if the slip says Color 14/Super. Never check Marco BRC Blue for a plain "blue cut ARC" line.
+- Dark Cross Comp PG KT HC axis label 'x STD' in the sheet: known quirk, owner will fix later. Search without the axis.
