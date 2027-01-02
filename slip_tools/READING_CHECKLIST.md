@@ -1,0 +1,31 @@
+# SLIP READING CHECKLIST - read this BEFORE every slip (owner is tired of repeating)
+
+## 1. GIVEN or NOT (most common error)
+- ONLY a line with a TICK (stroke/check through the line) AND/OR a DOT is given. Decide line by line.
+- alpha-like loop, bracket ">" shape, X, cross, black blob, nothing = NOT given.
+- If the owner names the given lines (e.g. "X is ticked"), that is final. Never add other lines.
+- Never include a line "because it looks plausible". Unsure mark -> leave out, list it under "not given".
+- Packing paper (blue ink, "R" = pairs) must equal my given total. If it does not, re-check marks, not quantities.
+
+## 2. Lens names - read the WORDS written on the slip, do not guess
+- Any line with an AXIS (x90, 135, 180...) = CYL or COMP lens. Axis written => cylinder.
+- "PG" => Dark PG tabs. "C.14"/"colour 14" => C.14 tabs. "B|" / "Bird" => BIRD. "C" circled = Connect, "M" circled = Marco.
+- "B/C" or "Blue cut" => BRC. "Blue cut Blue" => BRC Blue. "Blue cut prog" => BRC PROG. "Compound" => COMP tab.
+- "KT" without HC/HMC note => KT HC. "HC" alone with sph only => SV HC.
+- Plus cyl / minus cyl tab routing is in RULEBOOK.txt.
+- Line with no tab word: use the party's usual word (see RULEBOOK), do not invent.
+
+## 3. Quantity
+- Number at line start or after "=" is pairs. Circled number = quantity actually given. Circled 5,6,7 in a list = line number, not qty.
+- "1/2" = half pair. A tick on the quantity means that quantity.
+- If the quantity sits under one tick (e.g. "2 pairs", tick on the 2), the full quantity is given. Do not split it.
+
+## 4. Party
+- Use the existing saved party name from _HISTORY. Never create a new party. Ignore "bhai" / sub-names.
+- Moidul -> MOIDUL, Riyaaz -> RIAZ, Sunny/Sanu -> as the owner says. Unsure -> ask ONE short question.
+
+## 5. Reply format (short, in the order the slips were sent)
+- Per slip: given lines (lens name + axis), total pairs, packing check, "Staff missed: ..." (not-given lines that have stock).
+- Ask only real doubts, one line each. No long explanations. Owner has a limited plan.
+- After the owner says it is loaded: check _HISTORY once, trash posted files, then reply. No messages in between.
+- Staff-missed with stock -> STOCK DIFFERENCE file (owner has said: put all of them).
