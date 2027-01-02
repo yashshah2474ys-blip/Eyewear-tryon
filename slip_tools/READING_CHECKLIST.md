@@ -66,7 +66,7 @@
 - "PG H/C" with an ADD = PG KT HC (Dark). "PG B/C" sph only = Marco PG BRC HMC.
 - A number in brackets or circled beside a line = pairs GIVEN (it overrides the number at the front). Example: "2 ... (1)" = 1 given.
 - A plain written count beside a line on a packing paper (Kiran style: 10P, 3P, 36, 40) = pairs given. "1B" with a circled number under it: the circled number is the pairs (no box size guessing).
-- Circled letters name the brand envelope: C = Connect, M = Marco, D = Dark, "M/C" = Marco or Connect (use the cell that has stock). "N" = NEW GOODS: the staff gave it from the new goods, NOT from the stock file. Do not load these lines (owner, 2 Jan).
+- Circled letters name the brand envelope: C = Connect, M = Marco, D = Dark, "M/C" = Marco or Connect (use the cell that has stock). "N" (circled) = staff note about the new goods; it has NOTHING to do with me. Load the line normally. Never remove a line because of it (owner, 2 Jan).
 - "nahi hua" = NOT done. A tick AND a dot = given. Open ring or x = not given.
 - A number written as a total (e.g. "14 pcs") belongs to that one paper only. Check it paper by paper.
 - Sunny / Yusuf same-day rule (section 11) always applies; slip column = that slip.
